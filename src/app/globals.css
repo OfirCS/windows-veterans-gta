@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+
+  /* Warm, inviting color palette */
+  --color-primary: #c9a227;   /* Warm Gold */
+  --color-primary-dark: #a68521;
+  --color-primary-light: #e6c547;
+  --color-secondary: #3d3d3d; /* Softer charcoal */
+  --color-charcoal: #2a2a2a;
+  --color-grey-light: #f8f7f4; /* Warm off-white */
+  --color-accent: #d4a84b;
+}
+
+body {
+  background-color: #fdfcfa;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--color-secondary);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
